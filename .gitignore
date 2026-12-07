@@ -1,0 +1,10 @@
+node_modules/
+.DS_Store
+.wrangler/
+src/.vitepress/dist/
+src/.vitepress/cache/
+# Sections are fetched at their pinned commit by scripts/sections.mjs.
+src/*/
+!src/.vitepress/
+!src/public/
+src/public/*/

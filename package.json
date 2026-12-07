@@ -1,0 +1,38 @@
+{
+  "name": "verifiableformats-site",
+  "private": true,
+  "description": "The verifiableformats.org site: one build and one Worker for the Verifiable Formats family.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "sections": "node scripts/sections.mjs",
+    "dev": "npm run sections && vitepress dev src",
+    "build": "npm run sections && vitepress build src && node scripts/llms.mjs",
+    "preview": "wrangler dev",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/worker.test.ts test/build.test.ts",
+    "test:compatibility": "node --test test/compatibility.test.ts",
+    "smoke": "node scripts/smoke.mjs"
+  },
+  "dependencies": {
+    "@verifiableplanformat/mcp-server": "0.5.0"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "5.20261205.1",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "@types/node": "22.20.7",
+    "@types/semver": "7.8.0",
+    "semver": "7.8.6",
+    "typescript": "5.9.3",
+    "vitepress": "1.6.4",
+    "wrangler": "4.171.1"
+  },
+  "overrides": {
+    "vitepress": {
+      "vite": "6.4.6"
+    }
+  }
+}
