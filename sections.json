@@ -1,0 +1,9 @@
+{
+  "sections": [
+    {
+      "name": "vpf",
+      "repository": "verifiableformats/vpf",
+      "commit": "44348780ba16ded1ba4777dbc01087de403125d7"
+    }
+  ]
+}
