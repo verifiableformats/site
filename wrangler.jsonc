@@ -1,0 +1,15 @@
+// One Worker serves both domains: worker/index.ts decides by host, and every other address is the built site.
+// The custom domains are added here only when the owner approves moving them from the old Worker.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "verifiableformats",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./src/.vitepress/dist",
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": true
+  },
+  "observability": { "enabled": true }
+}
