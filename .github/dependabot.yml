@@ -5,6 +5,10 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    ignore:
+      # The types follow the Node version the site runs on; move them with that version.
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
     groups:
       site:
         patterns: ["*"]
