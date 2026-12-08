@@ -3,12 +3,12 @@
     {
       "name": "vpf",
       "repository": "verifiableformats/vpf",
-      "commit": "766bd9077e4b1271e5c468db5549e2c13deccd7b"
+      "commit": "8006e78fce8ef8a9ae360eaae8093b88fbfeef0c"
     },
     {
       "name": "vbf",
       "repository": "verifiableformats/vbf",
-      "commit": "a7ca6195564dbf4a0db062c18bc159dd4627c945"
+      "commit": "62bdbf2208a39e4c37891c908a6a1bb63236de73"
     },
     {
       "name": "verifier",
