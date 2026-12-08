@@ -7,7 +7,7 @@
 //   for good to the same path under /vpf/ on the new domain.
 // - www. of either domain moves to the bare domain.
 
-import { handle as handleMcp } from "@verifiableplanformat/mcp-server/http";
+import { handle as handleMcp } from "@verifiableformats/mcp-server/http";
 
 import { HOST, KEPT_ON_OLD_HOST, OLD_HOST } from "./hosts.ts";
 

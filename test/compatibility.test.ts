@@ -55,12 +55,12 @@ type Found = Map<string, Set<string>>;
 
 /** How each package is proven: by checking every case, or by depending on a package of the set that was. */
 const PROOFS: Record<string, (pkg: Package, cases: string[], set: Package[]) => Promise<Found | void>> = {
-  "@verifiableplanformat/vpf": async ({ name, version }, files) => {
+  "@verifiableformats/vpf": async ({ name, version }, files) => {
     const dir = npmInstall(name, version);
     const { check } = await import(pathToFileURL(join(dir, "node_modules", name, "dist", "index.js")).href);
     return new Map(files.map((file) => [file, reasons(check(readFileSync(file, "utf8")).problems)]));
   },
-  "@verifiableplanformat/mcp-server": async ({ name, version }, files) => {
+  "@verifiableformats/mcp-server": async ({ name, version }, files) => {
     const dir = npmInstall(name, version);
     const { handle } = await import(pathToFileURL(join(dir, "node_modules", name, "dist", "http.js")).href);
     const transport = new StreamableHTTPClientTransport(new URL("https://example.org/mcp"), {
@@ -145,9 +145,9 @@ async function dependedOn({ name, version }: Package, set: Package[], users: str
 }
 
 it("the site's /mcp serves the MCP server of the newest set", () => {
-  const listed = sets[0].packages.find((p) => p.name === "@verifiableplanformat/mcp-server");
+  const listed = sets[0].packages.find((p) => p.name === "@verifiableformats/mcp-server");
   assert.ok(listed, "the newest set lists no MCP server");
-  assert.equal(site.dependencies["@verifiableplanformat/mcp-server"], listed.version);
+  assert.equal(site.dependencies["@verifiableformats/mcp-server"], listed.version);
 });
 
 for (const [index, set] of sets.entries()) {

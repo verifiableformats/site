@@ -9,7 +9,7 @@ Before you write a plan, get the rules, in the first of these ways you can:
 
 Then, for every plan:
 - Follow those rules. Do not guess a field.
-- Check the plan with vpf_check, or with \`npx -y @verifiableplanformat/vpf check plan.vpf.json\`, and fix every problem until there is none.
+- Check the plan with vpf_check, or with \`npx -y @verifiableformats/vpf check plan.vpf.json\`, and fix every problem until there is none.
 - Give me the file and the plan in plain words: what each step does, who does it and what proves it is done.
 
 Tell me now which of the three ways you used.`;
