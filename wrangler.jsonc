@@ -1,5 +1,5 @@
 // One Worker serves both domains: worker/index.ts decides by host, and every other address is the built site.
-// The custom domains are added here only when the owner approves moving them from the old Worker.
+// The old domain, verifiableplanformat.org, joins the routes when it moves here from the old Worker.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "verifiableformats",
@@ -11,5 +11,9 @@
     "not_found_handling": "404-page",
     "run_worker_first": true
   },
+  "routes": [
+    { "pattern": "verifiableformats.org", "custom_domain": true },
+    { "pattern": "www.verifiableformats.org", "custom_domain": true }
+  ],
   "observability": { "enabled": true }
 }

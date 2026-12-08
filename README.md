@@ -70,8 +70,8 @@ versions, add it first in `compatibility.json`; `test/compatibility.test.ts` mus
 ## Publish
 
 Cloudflare builds and publishes the Worker from this repository: every branch gets a preview on workers.dev, and
-`main` is the production Worker. The build command is `npm run build`. The domains are attached in `wrangler.jsonc`
-only when they move to this Worker. After every publication, run `npm run smoke` against the addresses that changed.
+`main` is the production Worker. The build command is `npm run build`. The custom domains are listed in `wrangler.jsonc`;
+a domain joins the list when it moves to this Worker. After every publication, run `npm run smoke` against the addresses that changed.
 
 ## License
 
