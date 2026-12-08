@@ -11,6 +11,9 @@
     "not_found_handling": "404-page",
     "run_worker_first": true
   },
+  // Listing routes turns workers.dev off unless it is asked for: it keeps the preview address and the version previews.
+  "workers_dev": true,
+  "preview_urls": true,
   "routes": [
     { "pattern": "verifiableformats.org", "custom_domain": true },
     { "pattern": "www.verifiableformats.org", "custom_domain": true }

@@ -4,6 +4,8 @@
 // Run with `node --test test/worker.test.ts`.
 
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
 import { beforeEach, describe, it } from "node:test";
 
 import { Client } from "@modelcontextprotocol/sdk/client/index.js";
@@ -120,6 +122,14 @@ describe("the preview on workers.dev", () => {
   it("is the new domain", async () => {
     const answer = await call(`${PREVIEW}/vpf/docs/learn/steps`);
     assert.equal(await answer.text(), "file /vpf/docs/learn/steps");
+  });
+
+  it("stays on when the Worker has custom domains", () => {
+    // Wrangler turns workers.dev off when routes are listed and workers_dev is left out.
+    const text = readFileSync(join(import.meta.dirname, "..", "wrangler.jsonc"), "utf8");
+    const config = JSON.parse(text.replace(/^\s*\/\/.*$/gm, "")) as { workers_dev?: boolean; preview_urls?: boolean };
+    assert.equal(config.workers_dev, true);
+    assert.equal(config.preview_urls, true);
   });
 });
 
