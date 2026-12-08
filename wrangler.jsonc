@@ -1,5 +1,5 @@
 // One Worker serves both domains: worker/index.ts decides by host, and every other address is the built site.
-// The old domain, verifiableplanformat.org, joins the routes when it moves here from the old Worker.
+// The old domain, verifiableplanformat.org, keeps the addresses written into plans and moves the rest to /vpf.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "verifiableformats",
@@ -16,7 +16,8 @@
   "preview_urls": true,
   "routes": [
     { "pattern": "verifiableformats.org", "custom_domain": true },
-    { "pattern": "www.verifiableformats.org", "custom_domain": true }
+    { "pattern": "www.verifiableformats.org", "custom_domain": true },
+    { "pattern": "verifiableplanformat.org", "custom_domain": true }
   ],
   "observability": { "enabled": true }
 }
