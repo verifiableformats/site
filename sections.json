@@ -9,6 +9,11 @@
       "name": "vbf",
       "repository": "verifiableformats/vbf",
       "commit": "a7ca6195564dbf4a0db062c18bc159dd4627c945"
+    },
+    {
+      "name": "verifier",
+      "repository": "verifiableformats/verifier",
+      "commit": "f00e272a35c88486784110b2ef5ec5a77720b9ee"
     }
   ]
 }

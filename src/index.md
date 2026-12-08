@@ -16,7 +16,7 @@ it and any program can check it.
 | --- | --- | --- |
 | [VPF, Verifiable Plan Format](./vpf/) | The plan: every step says what is wanted, who does it and what proves it is done. | Version 1.1, draft |
 | [VBF, Verifiable Build Format](./vbf/) | What is built, from large tested pieces of each field, checked before it runs. | Version 0, draft |
-| Verifier | One engine that checks any of the formats against the rules of each field. | In design |
+| [Verifier](./verifier/) | One engine that checks any of the formats against the rules of each field. | Version 0, draft |
 
 The formats work together: a plan says what proves each step, and the verifier is how a step that builds something is
 proven. Each one keeps its own version, and the [versions that work together](./compatibility) are listed and tested.
