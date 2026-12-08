@@ -4,6 +4,11 @@
       "name": "vpf",
       "repository": "verifiableformats/vpf",
       "commit": "766bd9077e4b1271e5c468db5549e2c13deccd7b"
+    },
+    {
+      "name": "vbf",
+      "repository": "verifiableformats/vbf",
+      "commit": "a7ca6195564dbf4a0db062c18bc159dd4627c945"
     }
   ]
 }
