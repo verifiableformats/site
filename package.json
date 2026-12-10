@@ -18,7 +18,7 @@
     "smoke": "node scripts/smoke.mjs"
   },
   "dependencies": {
-    "@verifiableformats/mcp-server": "0.5.0"
+    "@verifiableformats/mcp-server": "0.5.2"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "5.20261205.1",
