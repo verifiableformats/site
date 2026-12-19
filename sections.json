@@ -8,7 +8,7 @@
     {
       "name": "vbf",
       "repository": "verifiableformats/vbf",
-      "commit": "409fe2e728f8fa9d404080f301d44421cde498d2"
+      "commit": "d3ead3e114c46c87765ea9e235829cdd468053a7"
     },
     {
       "name": "verifier",
